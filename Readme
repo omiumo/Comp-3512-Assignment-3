@@ -1,6 +1,0 @@
-# COMP 3512 Assignment #3 — Art API
-
-A Node.js and Express REST API serving artists, galleries, and paintings data from JSON files using JavaScript array methods.
-
-## Endpoints
-
