@@ -21,6 +21,26 @@ https://comp-3512-assignment-3.onrender.com/
 
 ## Endpoints
 
+## API Endpoints
+
+| API Endpoint | Description |
+| --- | --- |
+| `/api/paintings` | Get all paintings |
+| `/api/painting/:id` | Get painting by ID (also tested with invalid/non-existent IDs) |
+| `/api/painting/gallery/:id` | Get paintings by gallery ID |
+| `/api/painting/artist/:id` | Get paintings by artist ID |
+| `/api/painting/year/:start/:end` | Get paintings within a year range |
+| `/api/painting/title/:value` | Search paintings by title |
+| `/api/artists` | Get all artists |
+| `/api/artists/:nationality` | Get artists by nationality |
+| `/api/artists/year/:nationality/:start/:end` | Get artists by nationality and year range |
+| `/api/galleries` | Get all galleries |
+| `/api/galleries/:country` | Get galleries by country |
+
+
+
+## Links  
+
 **Paintings** 
 - https://comp-3512-assignment-3.onrender.com/api/paintings
 - https://comp-3512-assignment-3.onrender.com/api/painting/433
