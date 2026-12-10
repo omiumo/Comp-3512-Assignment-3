@@ -28,7 +28,7 @@ function handleArtists(dataProvider, app) {
     });
 
     // get artists by year range and country (not case sensitive)
-    app.get('/api/artists/year/:min/:max/:country', function(req, resp) {
+    app.get('/api/artists/year/:country/:min/:max', function(req, resp) {
         const minYear = Number(req.params.min);
         const maxYear = Number(req.params.max);
         const countrySearch = req.params.country.toLowerCase();
