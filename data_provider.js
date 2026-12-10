@@ -4,7 +4,7 @@ const path = require('path');
 //data loder helper
 
 const jsonDataLoader = (filename) => {
-    const jsonPath = path.join(__dirname, 'Data', filename);
+    const jsonPath = path.join(__dirname, 'data', filename);
     const jsonData =fs.readFileSync(jsonPath,'utf8');
     return JSON.parse(jsonData);
 };
