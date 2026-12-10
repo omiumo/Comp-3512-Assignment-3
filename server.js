@@ -7,6 +7,8 @@ const router = require('./scripts/api-router');
 
 
 router.handleArtists(dataProvider, app);
+router.handleGalleries(dataProvider, app);
+router.handlePaintings(dataProvider, app);
 
 //handles the errors for unkown routes
 app.use((req, resp) => {
