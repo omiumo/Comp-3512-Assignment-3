@@ -3,7 +3,7 @@ const express = require('express');
 const app = express();
 
 const dataProvider = require('./data_provider');
-const router = require('./scripts/api-router');
+const router = require('./scripts/api-router.js');
 
 
 router.handleArtists(dataProvider, app);
