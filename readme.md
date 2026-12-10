@@ -9,6 +9,13 @@ A Node.js and Express REST API serving artists, galleries, and paintings data fr
 
 https://comp-3512-assignment-3.onrender.com/
 
+## Technologies Used
+
+**Runtime: Node.js** 
+**Framework : Express** 
+**Data : Local JSON Files Provided** 
+**Hosting: Render.com** 
+
 ## Endpoints
 
 **Paintings** 
