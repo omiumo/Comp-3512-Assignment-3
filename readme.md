@@ -19,7 +19,6 @@ https://comp-3512-assignment-3.onrender.com/
 
 **Hosting: Render.com**   
 
-## Endpoints
 
 ## API Endpoints
 
@@ -39,7 +38,7 @@ https://comp-3512-assignment-3.onrender.com/
 
 
 
-## Links  
+## API Links  
 
 **Paintings** 
 - https://comp-3512-assignment-3.onrender.com/api/paintings
