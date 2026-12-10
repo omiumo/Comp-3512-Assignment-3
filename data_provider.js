@@ -9,9 +9,9 @@ const jsonDataLoader = (filename) => {
     return JSON.parse(jsonData);
 };
 
-const artists = loadData('artists.json');
-const galleries = loadData('galleries.json');
-const paintings = loadData('paintings-nested.json');
+const artists = jsonDataLoader('artists.json');
+const galleries = jsonDataLoader('galleries.json');
+const paintings = jsonDataLoader('paintings-nested.json');
 
 module.exports = {
   artists,
