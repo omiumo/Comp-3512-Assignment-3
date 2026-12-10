@@ -11,10 +11,13 @@ https://comp-3512-assignment-3.onrender.com/
 
 ## Technologies Used
 
-**Runtime: Node.js** 
-**Framework : Express** 
-**Data : Local JSON Files Provided** 
-**Hosting: Render.com** 
+**Runtime: Node.js**   
+
+**Framework : Express**   
+
+**Data : Local JSON Files Provided**  
+
+**Hosting: Render.com**   
 
 ## Endpoints
 
