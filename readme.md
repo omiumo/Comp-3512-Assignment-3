@@ -26,7 +26,7 @@ https://comp-3512-assignment-3.onrender.com/
 | API Endpoint | Description |
 | --- | --- |
 | `/api/paintings` | Get all paintings |
-| `/api/painting/:id` | Get painting by ID (also tested with invalid/non-existent IDs) |
+| `/api/painting/:id` | Get painting by ID  |
 | `/api/painting/gallery/:id` | Get paintings by gallery ID |
 | `/api/painting/artist/:id` | Get paintings by artist ID |
 | `/api/painting/year/:start/:end` | Get paintings within a year range |
